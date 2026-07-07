@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="Localizable.strings">
+    <body>
+      <trans-unit id="welcome_message">
+        <source>Welcome to our application!</source>
+        <target state="final">Bienvenue dans notre application !</target>
+        <note>A warm welcoming message displayed on the home screen.</note>
+      </trans-unit>
+      <trans-unit id="login_button">
+        <source>Log In</source>
+        <target state="needs-translation"></target>
+        <note>Text on the main login button.</note>
+      </trans-unit>
+      <trans-unit id="error_network">
+        <source>A network error occurred. Please try again.</source>
+        <target state="needs-review-translation">Une erreur réseau est survenue. Veuillez réessayer.</target>
+        <note>Displayed when API connection fails.</note>
+      </trans-unit>
+      <trans-unit id="logout_button">
+        <source>Log Out</source>
+        <target state="signed-off">Se déconnecter</target>
+        <note>Text on the profile menu logout item.</note>
+      </trans-unit>
+      <trans-unit id="cancel_action">
+        <source>Cancel</source>
+        <note>Common cancel button text.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

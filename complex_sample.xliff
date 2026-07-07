@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:html="http://www.w3.org/1999/xhtml">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="Rise Content - Lesson 1">
+    <body>
+      <trans-unit id="course_title">
+        <source>Welcome to <g id="1" ctype="bold">Advanced leadership</g> training.</source>
+        <target state="needs-translation"></target>
+        <note>Main title of the course.</note>
+      </trans-unit>
+      <trans-unit id="lesson_description">
+        <source>In this lesson, you will learn the following concepts:<x id="1" ctype="lb"/>- Self-awareness<x id="2" ctype="lb"/>- High-impact <g id="2" ctype="italic">communication</g><x id="3" ctype="lb"/>- Active listening.</source>
+        <target state="needs-review-translation">Dans cette leçon, vous apprendrez les concepts suivants :<x id="1" ctype="lb"/>- Conscience de soi<x id="2" ctype="lb"/>- Communication à fort impact<x id="3" ctype="lb"/>- Écoute active.</target>
+        <note>Description of lesson 1 with formatting tags and line breaks.</note>
+      </trans-unit>
+      <trans-unit id="web_link">
+        <source>For more information, please read the <g id="1" ctype="x-link" html:href="https://example.com/leadership">Leadership Guide</g> online.</source>
+        <target state="needs-translation"></target>
+        <note>Help link for learners.</note>
+      </trans-unit>
+      <trans-unit id="interactive_q1">
+        <source>True or False: A manager and a leader perform the <g id="1" ctype="underlined">exact same</g> organizational roles.</source>
+        <target state="final">Vrai ou Faux : Un manager et un leader jouent <g id="1" ctype="underlined">exactement les mêmes</g> rôles organisationnels.</target>
+        <note>Interactive quiz question.</note>
+      </trans-unit>
+      <trans-unit id="rich_paragraph">
+        <source>Review the logo below:<x id="logo" ctype="image" html:src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=100"/> then write down your <g id="bold_note" ctype="bold">initial thoughts</g>.</source>
+        <target state="needs-translation"></target>
+        <note>Includes an image reference tag and bold formatting.</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
